@@ -1,0 +1,7 @@
+{
+  "name": "InterviewIQ",
+  "description": "An AI-powered voice interview system that assesses candidates based on their resume, providing real-time feedback and a comprehensive career evaluation dashboard.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
